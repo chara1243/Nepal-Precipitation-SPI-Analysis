@@ -1,0 +1,8 @@
+earthengine-api
+xarray
+numpy
+pandas
+matplotlib
+geemap
+xee
+standard_precip
